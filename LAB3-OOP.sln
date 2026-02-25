@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LAP3_OOP", "LAP3_OOP.csproj", "{259D859F-F16A-0282-FDD7-095D7F5B6D1A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{259D859F-F16A-0282-FDD7-095D7F5B6D1A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{259D859F-F16A-0282-FDD7-095D7F5B6D1A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{259D859F-F16A-0282-FDD7-095D7F5B6D1A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{259D859F-F16A-0282-FDD7-095D7F5B6D1A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {23654710-E1A1-42BE-A1F5-B604EAD5353B}
+	EndGlobalSection
+EndGlobal
